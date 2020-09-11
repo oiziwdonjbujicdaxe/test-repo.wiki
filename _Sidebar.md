@@ -1,16 +1,19 @@
-**Manual**
 
-<details><summary>Introduction</summary>
+<b>Manual</b>
 
-* [[Installation]]
 
+<details> <summary><b>Introduction</h4></b></summary>
+    <li>[[Installation]]</li>
 </details>
 
 
-<details>
- <summary><strong>Constructors</strong></summary>
- <h5><details>
-   <summary>Containers</summary>
-    [[V2]]
- </details></h5>
+<details> <summary><b>Constructors</b></summary>
+    <blockquote>
+        <details><summary>Containers</summary>
+            <blockquote>
+                <li>[[V2]]</li>
+                <li>[[V4]]</li>
+            </blockquote>
+        </details>
+    </blockquote>
 </details>
