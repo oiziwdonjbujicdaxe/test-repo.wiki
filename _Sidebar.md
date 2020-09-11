@@ -1,8 +1,8 @@
-ABC
-
+Manual
 ***
 
 * [[Installation]]
+* [[Test]]
 
 <details><summary>CLICK ME</summary>
 
