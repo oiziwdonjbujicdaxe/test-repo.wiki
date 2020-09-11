@@ -4,5 +4,8 @@ ABC
 
 * [[Installation]]
 
-- [x] ABC
-- [ ] BCA
+<details><summary>CLICK ME</summary>
+
+Hidden 
+
+</details>
