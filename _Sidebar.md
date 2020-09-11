@@ -1,5 +1,4 @@
 Manual
-***
 
 * [[Installation]]
 * [[Test]]
