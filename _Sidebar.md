@@ -3,7 +3,9 @@
 
 
 <details> <summary><b>Introduction</h4></b></summary>
-    <li>[[Installation]]</li>
+    <blockquote>
+        <li>[[Installation]]</li>
+    </blockquote>
 </details>
 
 
